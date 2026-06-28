@@ -1,0 +1,15 @@
+﻿  Snakegame.cpp
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(95,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(97,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(99,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(101,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(103,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(109,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(115,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(121,27): warning C4244: '=': conversion from 'SHORT' to 'char', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(165,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(689,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(829,9): warning C4101: 'key': unreferenced local variable
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(1009,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\User\source\repos\PF-snakegame\Snakegame.cpp(1043,13): warning C4101: 'key': unreferenced local variable
+  PF-snakegame.vcxproj -> C:\Users\User\source\repos\PF-snakegame\x64\Debug\PF-snakegame.exe
