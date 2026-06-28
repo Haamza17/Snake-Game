@@ -748,6 +748,8 @@ void setConsoleColor(int red, int green, int blue) {
 
 
 int mainMenu() {
+
+    cout << "welcome to the snake game boys" << endl;
     int m = 1; // Initialize selected menu option to the first option
     const int menuOptions = 5; // Total menu options (including "Exit")
     int key; // Variable to store key input
