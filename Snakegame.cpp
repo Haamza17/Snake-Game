@@ -1423,7 +1423,7 @@ int main() {
             int x1[100], x2[100], y1[100], y2[100];
 
             // Wall customization
-            cout << "How Many Walls You Wanna Flex?:\n";
+            cout << "How Many Walls You Want to make?:\n";
 
             // Loop to get valid input for Walls
             do {
